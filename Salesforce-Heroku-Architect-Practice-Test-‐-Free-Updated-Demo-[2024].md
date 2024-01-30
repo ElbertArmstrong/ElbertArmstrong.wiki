@@ -34,7 +34,7 @@
 	<p style="text-align: justify;"><strong>Comprehensive Preparation:</strong> Whether you choose Salesforce Heroku Architect Dumps PDF, desktop-based, or web-based Heroku Architecture Designer Heroku Architect practice test formats, our questions cover all aspects of the exam, giving you a holistic preparation experience.</p>
 	</li>
 	<li>
-	<p style="text-align: justify;"><strong>Confidence Booster:</strong> Track your progress, identify strengths and weaknesses, and boost your confidence level with our Salesforce Certified Heroku Architect Heroku Architect practice test software.</p>
+	<p style="text-align: justify;"><strong>Confidence Booster:</strong> Track your progress, identify strengths and weaknesses, and boost your confidence level with our Salesforce Certified Heroku Architect practice test software.</p>
 	</li>
 	<li>
 	<p style="text-align: justify;"><strong>Flexible Learning:</strong> Study on your terms with our accessible <strong><a href="https://www.braindumpsstore.com/salesforce-dumps">Salesforce&nbsp;Questions</a></strong>&nbsp;format or simulate real exam conditions with our desktop and web-based options.</p>
